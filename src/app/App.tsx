@@ -51,5 +51,3 @@ export const App = () => {
     </ThemeProvider>
   )
 }
-
-// T7Z-Mud-V76
